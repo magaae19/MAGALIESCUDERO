@@ -1,0 +1,82 @@
+body {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: hwb(239 66% 1%);
+}
+header {
+    background-color: rgb(140, 142, 233);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 0.10rem;
+    font-size: 20px;
+    font-family: "Playfair Display", serif;
+}
+footer {
+    background-color: rgb(140, 142, 233);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 0.10rem;
+}
+nav {
+    background-color: rgb(124, 126, 240);
+    padding: 2rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+}
+main {
+    padding: 2rem;
+    display: flex;
+    gap: 3rem;
+}
+article, aside {
+    width: 450%;
+}
+strong {
+    color: #000000;
+}
+blockquote{
+    font-style: italic;
+    color: 550c0c;
+} 
+article {
+    background-color: rgb(176, 145, 238);
+    padding: 1rem;
+    border-radius: 25px;
+    margin-bottom: 1rem;
+    width: 100%;
+    font-size: 25px;
+}
+aside {
+    background-color: rgb(176, 145, 238);
+    padding: 1rem;
+    border-left: 4px solid rgb(1176, 145, 238);
+    border-radius: 7px;
+}
+th {
+    background-color: rgb(176, 145, 238);
+}
+th, td {
+    border: 1px solid black;
+    padding: 0.5rem;
+} 
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+img {
+    max-width: 100%;
+    margin-top: 1rem;
+    border-radius: 8px;
+}
+footer a {
+    color: rgb(176, 145, 238);
+    text-decoration: none;
+}
